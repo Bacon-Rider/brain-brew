@@ -27,12 +27,35 @@
       margin: 0.75rem 0 0;
       line-height: 1.6;
     }
+    .game-link {
+      display: block;
+      margin: 2rem auto 0;
+      max-width: 20rem;
+      overflow: hidden;
+      border-radius: 1rem;
+      background: #263a31;
+      color: #fff;
+      text-decoration: none;
+    }
+    .thumbnail {
+      display: block;
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      object-fit: contain;
+      background: #dbe6d8;
+    }
+    .game-name { display: block; padding: 1rem; }
+    a:focus-visible { outline: 3px solid #945023; outline-offset: 4px; }
   </style>
 </head>
 <body>
   <main>
     <h1>Brain Brew</h1>
-    <p>접속 확인용 페이지입니다.</p>
+    <p>가볍게 시작하는 두뇌 워밍업</p>
+    <a class="game-link" href="./games/number-rush/index.html">
+      <img class="thumbnail" src="./games/number-rush/images/number_rush_thumbnail.svg" alt="" width="320" height="180">
+      <strong class="game-name">Number Rush</strong>
+    </a>
   </main>
 </body>
 </html>
