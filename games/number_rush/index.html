@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Number Rush | Brain Brew</title>
+  <link rel="stylesheet" href="./number_rush.css">
+  <script src="./number_rush.js" defer></script>
+</head>
+<body>
+  <main>
+    <a href="../../index.html">Brain Brew 홈</a>
+    <h1>Number Rush</h1>
+    <div class="layout">
+      <section class="panel" aria-label="게임">
+        <div class="stats">
+          <span>다음 숫자 <strong id="next">1</strong></span>
+          <span>경과 시간 <strong id="timer">00:00.000</strong></span>
+        </div>
+        <div class="board-area">
+          <div class="board" id="board" role="group" aria-label="숫자판"></div>
+          <div id="overlay" class="overlay">
+            <button id="start" type="button">시작하기</button>
+          </div>
+        </div>
+        <p id="status" role="status">시작하기를 누르면 시간이 흐르기 시작합니다.</p>
+        <button id="replay" type="button" hidden>다시 하기</button>
+      </section>
+      <aside>
+        <section class="panel">
+          <h2>게임 규칙</h2>
+          <p>시작하기를 누르고 1부터 25까지 차례대로 누르세요. 틀린 숫자를 눌러도 진행도는 유지됩니다.</p>
+        </section>
+        <section class="panel">
+          <h2>내 기록 상위 5개</h2>
+          <ol id="records"></ol>
+          <p id="storage-note">이 브라우저에 저장된 완료 시간을 빠른 순으로 표시합니다.</p>
+        </section>
+      </aside>
+    </div>
+  </main>
+</body>
+</html>

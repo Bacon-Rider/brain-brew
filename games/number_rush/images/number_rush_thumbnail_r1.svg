@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" role="img" aria-labelledby="title desc">
+  <title id="title">Number Rush</title>
+  <desc id="desc">A 16:9 Number Rush thumbnail with a randomized 5 by 5 board. All unfinished tiles use the same appearance; completed tiles share one muted color; the next target is shown only above the grid.</desc>
+  <defs>
+    <rect id="tile" width="98" height="98" rx="13"/>
+  </defs>
+  <rect width="1280" height="720" fill="#F7F1E6"/>
+  <g fill="#263A31" font-family="Arial, 'Malgun Gothic', sans-serif">
+    <text x="64" y="157" font-size="30" font-weight="700" letter-spacing="3">BRAIN BREW</text>
+    <text x="58" y="293" font-size="113" font-weight="800" letter-spacing="-4">NUMBER</text>
+    <text x="58" y="407" font-size="113" font-weight="800" letter-spacing="-4">RUSH</text>
+    <text x="64" y="516" font-size="48" font-weight="700">1부터 25까지</text>
+    <text x="64" y="579" font-size="48" font-weight="700">순서대로 누르기</text>
+  </g>
+  <rect x="640" y="56" width="608" height="608" rx="32" fill="#DBE6D8"/>
+  <g transform="translate(675 91)" fill="#FFFDF8" stroke="#A7B9A5" stroke-width="2">
+    <g transform="translate(0 0)">
+      <use href="#tile" x="0"/>
+      <use href="#tile" x="110"/>
+      <use href="#tile" x="220"/>
+      <use href="#tile" x="330"/>
+      <use href="#tile" x="440"/>
+    </g>
+    <g transform="translate(0 110)">
+      <use href="#tile" x="0"/>
+      <use href="#tile" x="110"/>
+      <use href="#tile" x="220"/>
+      <use href="#tile" x="330"/>
+      <use href="#tile" x="440"/>
+    </g>
+    <g transform="translate(0 220)">
+      <use href="#tile" x="0"/>
+      <use href="#tile" x="110"/>
+      <use href="#tile" x="220"/>
+      <use href="#tile" x="330"/>
+      <use href="#tile" x="440"/>
+    </g>
+    <g transform="translate(0 330)">
+      <use href="#tile" x="0"/>
+      <use href="#tile" x="110"/>
+      <use href="#tile" x="220"/>
+      <use href="#tile" x="330"/>
+      <use href="#tile" x="440"/>
+    </g>
+    <g transform="translate(0 440)">
+      <use href="#tile" x="0"/>
+      <use href="#tile" x="110"/>
+      <use href="#tile" x="220"/>
+      <use href="#tile" x="330"/>
+      <use href="#tile" x="440"/>
+    </g>
+  </g>
+  <g transform="translate(675 91)" fill="#263A31" font-family="Arial, sans-serif" font-size="51" font-weight="700" text-anchor="middle">
+    <g transform="translate(0 0)">
+      <text x="49" y="67">14</text>
+      <text x="159" y="67">3</text>
+      <text x="269" y="67">20</text>
+      <text x="379" y="67">8</text>
+      <text x="489" y="67" font-weight="900">1</text>
+    </g>
+    <g transform="translate(0 110)">
+      <text x="49" y="67">6</text>
+      <text x="159" y="67">17</text>
+      <text x="269" y="67">12</text>
+      <text x="379" y="67">25</text>
+      <text x="489" y="67">10</text>
+    </g>
+    <g transform="translate(0 220)">
+      <text x="49" y="67">22</text>
+      <text x="159" y="67">4</text>
+      <text x="269" y="67">15</text>
+      <text x="379" y="67">2</text>
+      <text x="489" y="67">19</text>
+    </g>
+    <g transform="translate(0 330)">
+      <text x="49" y="67">7</text>
+      <text x="159" y="67">24</text>
+      <text x="269" y="67">11</text>
+      <text x="379" y="67">5</text>
+      <text x="489" y="67">21</text>
+    </g>
+    <g transform="translate(0 440)">
+      <text x="49" y="67">9</text>
+      <text x="159" y="67">16</text>
+      <text x="269" y="67">23</text>
+      <text x="379" y="67">13</text>
+      <text x="489" y="67">18</text>
+    </g>
+  </g>
+</svg>
