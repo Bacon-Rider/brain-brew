@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Jump Rush | Brain Brew</title>
+  <link rel="stylesheet" href="jump_rush.css">
+  <script src="jump_rush.js" defer></script>
+</head>
+<body>
+  <main>
+    <a href="../../index.html">Brain Brew 홈</a>
+    <h1>Jump Rush</h1>
+    <div class="layout">
+      <section aria-label="게임">
+        <div class="stats">
+          <span>점수 <strong id="score">0</strong></span>
+          <span>난이도 <strong id="stage">1단계 · 속도 1/4</strong></span>
+          <span>이동 속도 <strong id="speed">205</strong></span>
+        </div>
+        <div class="arena">
+          <canvas id="field" width="640" height="360" tabindex="0" aria-label="Jump Rush 플레이 화면" aria-describedby="instructions"></canvas>
+          <div id="overlay" class="overlay">
+            <p id="result" role="status"></p>
+            <button id="start" type="button">시작하기</button>
+          </div>
+        </div>
+      </section>
+      <aside class="info">
+        <section aria-labelledby="instructions-title">
+          <h2 id="instructions-title">게임 방법</h2>
+          <p id="instructions">스페이스바를 누르거나 게임 화면을 클릭·터치하세요. 길게 누르면 더 높이 뛰고, 공중에서도 놓았다가 다시 누르면 점프합니다. 천장, 바닥 또는 장애물에 닿으면 게임이 끝납니다. 지나친 장애물마다 1점을 얻습니다.</p>
+        </section>
+        <section aria-labelledby="ranking-title">
+          <h2 id="ranking-title">게임 순위</h2>
+          <ol id="ranking"></ol>
+          <p id="storage-note">이 브라우저의 개인 기록입니다. 점수가 같으면 더 오래 생존한 기록이 앞섭니다.</p>
+        </section>
+      </aside>
+    </div>
+  </main>
+</body>
+</html>
