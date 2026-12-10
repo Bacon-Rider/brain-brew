@@ -62,7 +62,7 @@ function prepareRound() {
     tile.type = "button";
     tile.className = "tile";
     tile.disabled = true;
-    tile.textContent = number;
+    tile.dataset.number = number;
     tile.addEventListener("click", () => selectNumber(tile, number));
     return tile;
   });
@@ -131,7 +131,10 @@ start.addEventListener("click", () => {
   if (overlay.hidden) return;
   startedAt = performance.now();
   overlay.hidden = true;
-  for (const tile of board.children) tile.disabled = false;
+  for (const tile of board.children) {
+    tile.textContent = tile.dataset.number;
+    tile.disabled = false;
+  }
   statusMessage.textContent = "다음 숫자 1";
   board.firstElementChild.focus();
   updateTimer();
